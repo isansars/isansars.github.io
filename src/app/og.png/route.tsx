@@ -42,8 +42,8 @@ export async function GET() {
             Product Manager · Founder
           </div>
           <div style={{ marginTop: 14, fontSize: 25, lineHeight: 1.45, color: C.inkSoft }}>
-            Building payment products at Artajasa and shipping Hey Dango with a team of AI
-            teammates.
+            Building payment products at Artajasa, and vibe coding personal projects with AI
+            in my free time.
           </div>
           <div style={{ marginTop: "auto", fontSize: 22, color: C.inkSoft }}>
             {SITE.url.replace(/^https?:\/\//, "")}

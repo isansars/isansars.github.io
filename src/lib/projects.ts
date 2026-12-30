@@ -35,11 +35,11 @@ export const projects: Project[] = [
   {
     slug: "dango-board",
     title: "Dango Board",
-    role: "Founder & Product Lead · Hey Dango",
+    role: "Builder · Personal project",
     period: "2026 — now",
     tags: ["0→1 product", "AI agents", "MCP", "SaaS"],
     summary:
-      "A cosy Jira + Confluence for AI agent teams: one owner, a few people and a crew of AI teammates plan, write, build and ship in one place, and nothing ships without the owner's go. Hey Dango's first product, live at board.heydango.com.",
+      "A cosy Jira + Confluence for AI agent teams: one owner, a few people and a crew of AI teammates plan, write, build and ship in one place, and nothing ships without the owner's go. A personal project, live at board.heydango.com.",
     coverKind: "devices",
     coverImage: "/assets/dango-board/board.jpg",
     coverPhoneImage: "/assets/dango-board/phone-board.jpg",
@@ -75,7 +75,7 @@ export const projects: Project[] = [
       },
       {
         heading: "How I run it",
-        body: "I run Hey Dango as its owner and product lead, with a crew of named AI teammates working the same sprint pipeline a product team would: Plan, Build, Ship, Learn. Every ticket carries its own acceptance criteria, design comes before build, QA tests each criterion, and I make every ship call.",
+        body: "Dango Board is a personal project I vibe code in my free time, with a crew of named AI teammates working the same sprint pipeline a product team would: Plan, Build, Ship, Learn. Every ticket carries its own acceptance criteria, design comes before build, QA tests each criterion, and I make every ship call.",
         list: [
           "🦁 Leo plans the sprint, 🐰 Poppy owns product, 🐱 Mochi designs",
           "🐨 Koa leads engineering, 🐧 Bubbles runs QA on every acceptance criterion",
@@ -99,7 +99,7 @@ export const projects: Project[] = [
       },
       {
         heading: "Where it stands",
-        body: "Dango Board is live at board.heydango.com, with a public front door at heydango.com that now shows Hey Dango's two products side by side: Dango Board and Dango Studio. Real testers sign up through Google, and an operator console tracks sign-ups, feedback and usage, and warns before the database plan runs out. Next: test plans that record which acceptance criteria they were written against.",
+        body: "Dango Board is live at board.heydango.com, with a public front door at heydango.com that now shows both projects side by side: Dango Board and Dango Studio. Real testers sign up through Google, and an operator console tracks sign-ups, feedback and usage, and warns before the database plan runs out. Next: test plans that record which acceptance criteria they were written against.",
       },
     ],
     links: [
@@ -110,11 +110,11 @@ export const projects: Project[] = [
   {
     slug: "dango-studio",
     title: "Dango Studio",
-    role: "Founder & Product Lead · Hey Dango",
+    role: "Builder · Personal project",
     period: "2026 — now",
     tags: ["0→1 product", "AI agents", "Content ops", "MCP"],
     summary:
-      "Your AI content team: campaigns and their pieces (films, posts, ads, articles, emails, landing pages) move from brief to published on one board. AI teammates research and draft, and people approve at the gates. Hey Dango's second product, live at studio.heydango.com.",
+      "Your AI content team: campaigns and their pieces (films, posts, ads, articles, emails, landing pages) move from brief to published on one board. AI teammates research and draft, and people approve at the gates. A personal project, live at studio.heydango.com.",
     coverKind: "devices",
     coverImage: "/assets/dango-studio/front-door.jpg",
     coverPhoneImage: "/assets/dango-studio/phone-front-door.jpg",
@@ -159,7 +159,7 @@ export const projects: Project[] = [
           "Campaigns, a pipeline by type of piece, and a content calendar by month and week that shows gaps per channel",
           "A piece's parts (brief, script, storyboard, copy) written in place, with the next step and who drafts it",
           "Rights as part of done: every asset carries a licence and a made-with-AI flag",
-          "Three AI modes: AI apps only (the default), your own Claude key (encrypted), or Hey Dango's Claude with a daily cap",
+          "Three AI modes: AI apps only (the default), your own Claude key (encrypted), or the app's shared Claude key with a daily cap",
           "14 MCP tools over OAuth 2.1, so Claude or ChatGPT can read and draft, but never approve",
           "An operators' view, rate limits and security headers, matching Dango Board",
         ],
