@@ -56,13 +56,13 @@ export const chapters = [
   {
     num: "04",
     title: "The Founder",
-    desc: "Aksene, a fashion label run with PM discipline; now Hey Dango, where a crew of AI teammates builds Dango Board and Dango Studio alongside me.",
+    desc: "Aksene, a fashion label run with PM discipline; now, in my free time, personal projects like Dango Board and Dango Studio, vibe coded with a crew of AI teammates.",
   },
   {
     num: "05",
     title: "What's Next",
     dark: true,
-    desc: "Leading payment products for Nusacita at Artajasa, growing Hey Dango, and heading to graduate study as an LPDP awardee — always up for a conversation about technology that democratizes opportunity.",
+    desc: "Leading payment products for Nusacita at Artajasa, vibe coding personal projects, and heading to graduate study as an LPDP awardee — always up for a conversation about technology that democratizes opportunity.",
     link: { href: "#contact", label: "Let's talk." },
   },
 ];
@@ -100,10 +100,10 @@ export const experience: {
   {
     years: "2026 — now",
     dot: "current",
-    company: "Hey Dango",
+    company: "Personal projects",
     location: "Remote",
-    role: "Founder & Product Lead — Dango Board, Dango Studio",
-    desc: "Building Hey Dango's products with a crew of AI teammates: Dango Board, a board where AI teammates plan, build and ship (47 sprints, v3.8), and Dango Studio, an AI content team (v0.6). Live at heydango.com.",
+    role: "Vibe coding with AI — Dango Board, Dango Studio",
+    desc: "What I build in my free time with a crew of AI teammates: Dango Board, a board where AI teammates plan, build and ship (47 sprints, v3.8), and Dango Studio, an AI content team (v0.6). Live at heydango.com.",
     link: { href: "/projects", label: "See the case studies →" },
   },
   {
